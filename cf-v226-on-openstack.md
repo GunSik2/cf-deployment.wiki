@@ -1,3 +1,9 @@
+key generation
+- jwt key
+```
+openssl genrsa -out privkey.pem 2048
+openssl rsa -pubout -in privkey.pem -out pubkey.pem
+```
 
 cf deployment manifest generation
 ``` bash
@@ -7,5 +13,6 @@ cf deployment manifest generation
 stub-cf.yml guide
 - https://docs.cloudfoundry.org/deploying/openstack/cf-stub-openstack.html
 - https://github.com/cloudfoundry/cf-release/tree/master/spec/fixtures/openstack
-- http://docs.cloudfoundry.org/deploying/common/consul-security.html
-
+- consul key : http://docs.cloudfoundry.org/deploying/common/consul-security.html
+- JWT key: https://github.com/cloudfoundry/uaa/blob/master/docs/Sysadmin-Guide.rst
+- haproxy ssl pem: https://github.com/cloudfoundry/cf-release/tree/master/example_manifests
