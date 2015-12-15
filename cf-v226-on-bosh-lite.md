@@ -91,6 +91,10 @@ bosh -n upload release releases/cf-226.yml
 bosh -n deploy
 ```
 
+CF 배포 확인
+``` bash
+bosh vms
+```
 
 Diego 소스 다운로드 
 ```
@@ -102,4 +106,8 @@ git checkout 0.1434.0
 (개발 빌드 시) ./scripts/update
 ```
 
+
+
+참조
+- https://docs.cloudfoundry.org/deploying/openstack/install_cf_openstack.html
 
