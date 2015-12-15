@@ -4,6 +4,13 @@ key generation
 openssl genrsa -out privkey.pem 2048
 openssl rsa -pubout -in privkey.pem -out pubkey.pem
 ```
+- haproxy ssl_pem
+```
+openssl genrsa -out cf.key 1024
+openssl req -new -key cf.key -out cf.csr // For the Common Name, you must enter "*." followed by your System Domain
+openssl x509 -req -in cf.csr -signkey cf.key -out cf.crt
+cat cf.crt && cat cf.key
+```
 
 cf deployment manifest generation
 ``` bash
