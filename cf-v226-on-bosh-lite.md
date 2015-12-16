@@ -96,15 +96,6 @@ CF 배포 확인
 bosh vms
 ```
 
-Diego 소스 다운로드 
-```
-cd ~/workspace
-git clone https://github.com/cloudfoundry-incubator/diego-release
-cd ~/workspace/diego-release
-git checkout 0.1434.0
-(개발 빌드 시) git checkout develop
-(개발 빌드 시) ./scripts/update
-```
 
 
 
