@@ -29,7 +29,7 @@ bosh deployment bosh-lite/deployments/diego.yml
 bosh -n deploy
 ```
 
-Diego 배포 테스트
+Diego 앱 배포 테스트
 - 웹브라우저에서 접속 확인: http://test-php.bosh-lite.io
 - 웹 접속이 되지 않는 경우 라우팅 등록: route add 10.244.0.0/24 192.168.50.4
 ``` bash
@@ -39,7 +39,7 @@ cf enable-diego test-php
 cf start test-php
 ```
 
-Diego Docker 배포
+Diego Docker 앱 배포 테스트
 - 웹브라우저에서 접속 확인: http://lattice-app.bosh-lite.io
 ``` bash
 cf docker-push docker-app cloudfoundry/lattice-app
