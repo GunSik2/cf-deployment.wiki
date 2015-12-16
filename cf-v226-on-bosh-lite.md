@@ -96,6 +96,12 @@ CF 배포 확인
 bosh vms
 ```
 
+CF 앱 배포 테스트
+``` bash
+mkdir -p test-php;  cd test-php
+echo "<?php phpinfo(); ?>" > index.php
+cf push test-php -b https://github.com/cloudfoundry/php-buildpack.git
+```
 
 
 
