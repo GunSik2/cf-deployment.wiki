@@ -116,6 +116,6 @@ cf push test-php -b https://github.com/cloudfoundry/php-buildpack.git
 
 
 참조
-- https://docs.cloudfoundry.org/deploying/openstack/install_cf_openstack.html
+- cf install guide: https://docs.cloudfoundry.org/deploying/openstack/install_cf_openstack.html
 - cli release: https://github.com/cloudfoundry/cli/releases
 
