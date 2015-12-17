@@ -50,13 +50,14 @@ gem install bosh_cli --no-ri --no-rdoc
 
 Bosh Stemcell 다운로드
 - 웹브라우저에서 https://bosh.io/stemcells 로 접속 후 최신 warden-boshlite stemcell을 선정하여 다운로드 받음
+- bosh-lite의 경우 cf v226 추천 stemcell 버전은 2776 (Openstack, AWS, Vmware의 경우 3147)  
 ``` bash
-wget https://s3.amazonaws.com/bosh-warden-stemcells/bosh-stemcell-3147-warden-boshlite-ubuntu-trusty-go_agent.tgz
+wget https://s3.amazonaws.com/bosh-warden-stemcells/bosh-stemcell-2776-warden-boshlite-ubuntu-trusty-go_agent.tgz
 ```
 
 Bosh Stremcell 업로드
 ``` bash
-bosh upload stemcell bosh-stemcell-3147-warden-boshlite-ubuntu-trusty-go_agent.tgz
+bosh upload stemcell bosh-stemcell-2776-warden-boshlite-ubuntu-trusty-go_agent.tgz
 ```
 
 CF 소스 다운로드 
