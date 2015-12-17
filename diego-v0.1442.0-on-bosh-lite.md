@@ -33,6 +33,7 @@ Diego 앱 배포 테스트
 - 웹브라우저에서 접속 확인: http://test-php.bosh-lite.io
 - 웹 접속이 되지 않는 경우 라우팅 등록: route add 10.244.0.0/24 192.168.50.4
 ``` bash
+cf install-plugin Diego-Enabler -r CF-Community
 cf enable-feature-flag diego_docker
 cf push test-php --no-start -b https://github.com/cloudfoundry/php-buildpack.git
 cf enable-diego test-php
