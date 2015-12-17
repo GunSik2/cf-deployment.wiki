@@ -97,6 +97,15 @@ CF 배포 확인
 bosh vms
 ```
 
+CF CLI 설치
+``` bash
+wget "https://cli.run.pivotal.io/stable?release=linux64-binary&version=6.14.0&source=github-rel"
+tar xvzf release=linux64-binary&version=6.14.0&source=github-rel
+rm -f release=linux64-binary&version=6.14.0&source=github-rel
+chmod +x cf
+mv cf /usr/local/bin
+```
+
 CF 앱 배포 테스트
 ``` bash
 mkdir -p test-php;  cd test-php
