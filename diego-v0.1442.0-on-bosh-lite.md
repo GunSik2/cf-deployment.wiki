@@ -53,3 +53,5 @@ cd ~/workspace/cf-release
     ~/workspace/diego-release/stubs-for-cf-release/enable_diego_windows_in_cc.yml 
 ```
 
+참고
+- ssh_proxy certificate : https://github.com/cloudfoundry-incubator/diego-design-notes/blob/master/ssh-access-and-policy.md
