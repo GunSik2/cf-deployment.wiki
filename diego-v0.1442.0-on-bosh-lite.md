@@ -43,7 +43,7 @@ cf start test-php
 Diego Docker 앱 배포 테스트
 - 웹브라우저에서 접속 확인: http://lattice-app.bosh-lite.io
 ``` bash
-cf docker-push docker-app cloudfoundry/lattice-app
+cf push docker-app -o cloudfoundry/lattice-app
 ```
 
 참고: Diego window enable
