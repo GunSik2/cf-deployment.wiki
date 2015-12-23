@@ -8,6 +8,7 @@ Bosh-lite VM 설치
 ``` bash
 cd bosh-lite
 vagrant up --provider=virtualbox
+(필요시)vagrant box update
 ```
 
 SSH 를 지원하는 클라이언트로 서버 접속
