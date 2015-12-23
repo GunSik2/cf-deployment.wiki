@@ -37,11 +37,11 @@ Ruby 설치
 \curl -sSL https://rvm.io/mpapis.asc | gpg --import -
 \curl -sSL https://get.rvm.io | bash -s stable --ignore-dotfiles 
 echo 'source ~/.rvm/scripts/rvm' > ~/.bash_profile
+. ~/.bash_profile
 rvm install ruby-2.1.7
 rvm rubygems current
 gem install bundle --no-document
 gem install rake
-. ~/.bash_profile
 ```
 
 Bosh CLI 설치
