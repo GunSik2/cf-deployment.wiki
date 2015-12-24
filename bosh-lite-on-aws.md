@@ -35,13 +35,18 @@ export BOSH_LITE_PRIVATE_KEY=~/.ssh/bosh-lite.pem
 
 Configure bosh-lite
 ```
-vi Vagrantfile  // add region info
+vi Vagrantfile  // add region info(Default us-east-1) 
 v.region = 'us-west-1'
 ```
 
 Start up bosh-lite
 ```
 vagrant up --provider=aws
+```
+
+To check ssh
+```
+vagrant ssh-config
 ```
 
 Reference
