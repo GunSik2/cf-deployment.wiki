@@ -21,7 +21,7 @@ ssh -p 2222 vagrant@127.0.0.1  (Default password: vagrant)
 기반 패키지 설치
 ``` bash
 sudo apt-get update
-sudo apt-get install curl unzip git libmysqlclient-dev libpq-dev
+sudo apt-get install curl unzip git libmysqlclient-dev libpq-dev unzip
 ```
 
 Go 설치
