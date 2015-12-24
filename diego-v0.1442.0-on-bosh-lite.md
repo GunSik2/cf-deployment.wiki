@@ -25,6 +25,7 @@ bosh upload release https://bosh.io/d/github.com/cloudfoundry-incubator/etcd-rel
 cd ~/workspace/diego-release
 bosh -n upload release releases/diego-0.1442.0.yml
 (직접 빌드 시) bosh create release --force; bosh -n upload release
+scripts/generate-bosh-lite-manifests
 bosh deployment bosh-lite/deployments/diego.yml
 bosh -n deploy
 ```
