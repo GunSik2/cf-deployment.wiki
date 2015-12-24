@@ -19,8 +19,8 @@ Create AWS Security Group
 - Key Pairs > Create key pair 
   - key pair name: bosh-lite
 ```
-mv ~/Downloads/bosh.pem ~/.ssh/bosh.pem  
-chmod 600 ~/.ssh/bosh.pem  
+mv ~/Downloads/bosh.pem ~/.ssh/bosh-lite.pem  
+chmod 600 ~/.ssh/bosh-lite.pem  
 ```
 
 Set environment variables
@@ -30,7 +30,7 @@ export BOSH_AWS_SECRET_ACCESS_KEY=<SECRET>
 export BOSH_LITE_KEYPAIR=bosh-lite  
 export BOSH_LITE_NAME=bosh-lite  
 export BOSH_LITE_SECURITY_GROUP=bosh-lite
-export BOSH_LITE_PRIVATE_KEY=~/.ssh/bosh.pem  
+export BOSH_LITE_PRIVATE_KEY=~/.ssh/bosh-lite.pem  
 ```
 
 Configure bosh-lite
