@@ -49,8 +49,21 @@ To check ssh
 vagrant ssh-config
 ```
 
+To secure bosh-lite password
+```
+bosh create user director
+  Enter new password: **************
+  Verify new password: **************
+bosh login director
+  Enter password:
+  Logged in as `director'
+bosh -n delete user admin
+  User `admin' has been deleted
+```
+
 Reference
 - Vagrant Download http://www.vagrantup.com/downloads
 - Bosh-lite AWS Provider https://github.com/cloudfoundry/bosh-lite/blob/master/docs/aws-provider.md
 - bosh-lite can be better on AWS https://blog.starkandwayne.com/2014/11/12/bosh-lite-can-be-better-on-aws/
 - Deploying Cloud Foundry (CF) to Bosh-Lite on AWS https://blog.starkandwayne.com/2015/11/24/deploying-cf-onto-aws-using-bosh-lite-on-aws/
+- Deploying BOSH Lite in a Subnet-Accessible Manner https://blog.pivotal.io/labs/labs/deploying-bosh-lite-subnet-accessible-manner
