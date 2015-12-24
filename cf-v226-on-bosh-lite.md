@@ -28,8 +28,8 @@ Go 설치
 ``` bash
 wget https://storage.googleapis.com/golang/go1.4.2.linux-amd64.tar.gz
 sudo tar -C /usr/local -xzf go1.4.2.linux-amd64.tar.gz
-echo ‘export GOROOT=/usr/local/go’ > ~/.bash_profile
-echo ‘export PATH=$PATH:$GOROOT/bin’ > ~/.bash_profile
+echo 'export GOROOT=/usr/local/go' > ~/.bash_profile
+echo 'export PATH=$PATH:$GOROOT/bin' >> ~/.bash_profile
 ```
 
 Ruby 설치
