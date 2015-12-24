@@ -56,6 +56,11 @@ Bosh Stemcell 다운로드
 wget https://s3.amazonaws.com/bosh-warden-stemcells/bosh-stemcell-2776-warden-boshlite-ubuntu-trusty-go_agent.tgz
 ```
 
+(AWS인 경우) bosh target 설정
+```
+bosh target <director_ip>
+```
+
 Bosh Stremcell 업로드
 ``` bash
 bosh upload stemcell bosh-stemcell-2776-warden-boshlite-ubuntu-trusty-go_agent.tgz
@@ -84,6 +89,9 @@ cd ~/workspace/cf-release
 ./scripts/generate-bosh-lite-dev-manifest //에러 무시하고 한번 더 실행
 ./scripts/generate-bosh-lite-dev-manifest
 ```
+
+(AWS인 경우) manifest domain 설정 변경
+- cf.yml 파일을 열고, bosh-lite.com 값을 모두 <director-ip>.xip.io 로 변경
 
 CF 배포
 ``` bash
