@@ -14,10 +14,10 @@ cd bosh-lite
 ```
 Create AWS Security Group
 - Security Groups > Create Security Group > Create "bosh" security 
-  - security name: bosh
-  - security rule: allow port 22, 25555
+  - security name: bosh-lite
+  - security rule: allow port 22, 25555, 80, 443, 8443
 - Key Pairs > Create key pair 
-  - key pair name: bosh
+  - key pair name: bosh-lite
 ```
 mv ~/Downloads/bosh.pem ~/.ssh/bosh.pem  
 chmod 600 ~/.ssh/bosh.pem  
@@ -27,10 +27,16 @@ Set environment variables
 ```
 export BOSH_AWS_ACCESS_KEY_ID=<KEY>  
 export BOSH_AWS_SECRET_ACCESS_KEY=<SECRET>  
-export BOSH_LITE_KEYPAIR=bosh  
+export BOSH_LITE_KEYPAIR=bosh-lite  
 export BOSH_LITE_NAME=bosh-lite  
-export BOSH_LITE_SECURITY_GROUP=sg-a4xxxxx 
+export BOSH_LITE_SECURITY_GROUP=bosh-lite
 export BOSH_LITE_PRIVATE_KEY=~/.ssh/bosh.pem  
+```
+
+Configure bosh-lite
+```
+vi Vagrantfile  // add region info
+v.region = 'us-west-1'
 ```
 
 Start up bosh-lite
@@ -42,3 +48,4 @@ Reference
 - Vagrant Download http://www.vagrantup.com/downloads
 - Bosh-lite AWS Provider https://github.com/cloudfoundry/bosh-lite/blob/master/docs/aws-provider.md
 - bosh-lite can be better on AWS https://blog.starkandwayne.com/2014/11/12/bosh-lite-can-be-better-on-aws/
+- Deploying Cloud Foundry (CF) to Bosh-Lite on AWS https://blog.starkandwayne.com/2015/11/24/deploying-cf-onto-aws-using-bosh-lite-on-aws/
