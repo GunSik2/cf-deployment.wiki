@@ -160,3 +160,4 @@ cloud_provider:
 Reference
 - https://bosh.io/docs/init-aws.html
 - https://docs.cloudfoundry.org/deploying/aws/
+- aws regions: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html#concepts-regions
