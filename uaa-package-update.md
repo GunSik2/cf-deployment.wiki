@@ -9,7 +9,7 @@ Update directly uaa vm
 - update uaa war file in uaa vm
   - uaa war is in "/var/vcap/packages/uaa/tomcat/webapps/ROOT.war"
   - create a temporary work directory and copy it, then unzip it (ROOT.war)
-  - update or patch it
+  - update or patch it (for example, WEB-INF/lib/cloudfoundry-identity-login-2.7.3.jar)
   - create a new zip and replace ROOT.war
 - restart uaa
   - login as root and restart uaa 
