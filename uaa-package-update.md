@@ -1,0 +1,19 @@
+How to upgrade uaa package?
+
+Several approaches
+- update directly uaa vm 
+- update director package
+- create a new release & redeploy cf/diego 
+
+Update directly uaa vm
+- update uaa war file in uaa vm
+  - uaa war is in "/var/vcap/packages/uaa/tomcat/webapps/ROOT.war"
+  - create a temporary work directory and copy it, then unzip it (ROOT.war)
+  - update or patch it
+  - create a new zip and replace ROOT.war
+- restart uaa
+  - login as root and restart uaa 
+``` bash
+monit restart uaa
+monit summary
+```
