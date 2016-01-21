@@ -3,7 +3,8 @@ How to upgrade uaa package?
 Several approaches
 - update directly uaa vm 
 - update director package
-- create a new release & redeploy cf/diego 
+- create a new release & redeploy only the updated vm
+- create a new release & redeploy the whole cf/diego 
 
 Update directly uaa vm
 - update uaa war file in uaa vm
