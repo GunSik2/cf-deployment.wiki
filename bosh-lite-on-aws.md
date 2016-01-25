@@ -9,7 +9,7 @@ vagrant plugin install vagrant-aws
 ```
 Clone bosh-lite
 ```
-sudo apt-get install git
+sudo apt-get install git -y
 git clone https://github.com/cloudfoundry/bosh-lite.git  
 cd bosh-lite 
 ```
