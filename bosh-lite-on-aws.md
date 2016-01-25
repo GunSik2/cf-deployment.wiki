@@ -50,7 +50,7 @@ To check ssh
 vagrant ssh-config
 ```
 
-To secure bosh-lite password
+To secure bosh-lite password, after installing & targeting bosh-lite
 ```
 bosh create user director
   Enter new password: **************
