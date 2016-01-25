@@ -21,7 +21,7 @@ ssh -p 2222 vagrant@127.0.0.1  (Default password: vagrant)
 기반 패키지 설치
 ``` bash
 sudo apt-get update
-sudo apt-get install curl unzip git libmysqlclient-dev libpq-dev unzip
+sudo apt-get install curl unzip git libmysqlclient-dev libpq-dev unzip -y
 ```
 
 Go 설치
@@ -68,7 +68,7 @@ bosh upload stemcell bosh-stemcell-2776-warden-boshlite-ubuntu-trusty-go_agent.t
 
 CF 소스 다운로드 
 ```
-cd ~/workspace
+mkdir ~/workspace; cd ~/workspace
 git clone https://github.com/cloudfoundry/cf-release
 cd ~/workspace/cf-release
 git checkout v226
