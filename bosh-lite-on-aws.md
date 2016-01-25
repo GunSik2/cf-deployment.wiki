@@ -1,7 +1,7 @@
 Install Vagrant 
 ```
 wget https://releases.hashicorp.com/vagrant/1.8.0/vagrant_1.8.0_x86_64.deb
-dpkg -i vagrant_1.8.0_x86_64.deb
+sudo dpkg -i vagrant_1.8.0_x86_64.deb
 ```
 Install aws plugin
 ```
