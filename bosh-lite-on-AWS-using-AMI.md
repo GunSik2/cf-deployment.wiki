@@ -3,6 +3,7 @@ Installation: EC2 api tool
 sudo apt-get install ec2-api-tools
 ```
 
+Create 
 Instanicate from AMI
 ``` bash
 ec2-run-instances ami-xxxxx -k ${EC2_KEYPAIR} -t <instance type>
