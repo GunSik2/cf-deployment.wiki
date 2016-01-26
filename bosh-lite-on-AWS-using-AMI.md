@@ -4,7 +4,7 @@ sudo apt-get install ec2-api-tools
 ```
 
 
-Create config file
+Create config file:  ~/.bashrc
 ```
 export EC2_KEYPAIR=<your keypair name> # name only, not the file name
 export EC2_URL=https://ec2.<your ec2 region>.amazonaws.com
@@ -12,9 +12,13 @@ export EC2_PRIVATE_KEY=$HOME/<where your private key is>/pk-XXXXXXXXXXXXXXXXXXXX
 export EC2_CERT=$HOME/<where your certificate is>/cert-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.pem
 export JAVA_HOME=/usr/lib/jvm/java-6-openjdk/
 ```
+- EC2_URL : 
+  - US-East (Northern Virginia) : ec2.us-east-1.amazonaws.com
+  - Asia Pacific (Tokyo) : ec2.ap-northeast-1.amazonaws.com
 
 Validate config file
 ```
+source ~/.bashrc
 ec2-describe-images -o self -o amazon
 ```
 
