@@ -30,3 +30,4 @@ ec2-run-instances ami-xxxxx -k ${EC2_KEYPAIR} -t <instance type>
 
 Reference
 - EC2 API Tool: https://help.ubuntu.com/community/EC2StartersGuide
+- Getting Started with Amazon EC2: http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2/
