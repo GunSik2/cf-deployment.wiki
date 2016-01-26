@@ -13,6 +13,11 @@ export EC2_CERT=$HOME/<where your certificate is>/cert-XXXXXXXXXXXXXXXXXXXXXXXXX
 export JAVA_HOME=/usr/lib/jvm/java-6-openjdk/
 ```
 
+Validate config file
+```
+ec2-describe-images -o self -o amazon
+```
+
 Instanciate from AMI
 ``` bash
 ec2-run-instances ami-xxxxx -k ${EC2_KEYPAIR} -t <instance type>
